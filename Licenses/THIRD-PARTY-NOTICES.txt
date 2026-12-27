@@ -1,0 +1,115 @@
+jGlancer: third-party notices
+
+jGlancer itself is free to use and closed source: jGlancer-LICENSE.txt.
+
+jGlancer includes the software and fonts listed below. Each is the property of its authors and is used under the
+licence named with it. The full texts of the licences that require it are in this folder.
+
+
+libmpv (mpv) — LGPL-2.1-or-later
+  Copyright (C) mpv developers. https://mpv.io
+  jGlancer uses libmpv as one separate library file with FFmpeg and other libraries inside it, linked dynamically: it may
+  be replaced with another compatible build. Both builds leave out the GPL parts of mpv and FFmpeg. Licence text:
+  LGPL-2.1.txt.
+  Windows: libmpv-2.dll, the LGPL build mpv-dev-lgpl-x86_64-20261225-git-af4a2cd749 of
+  https://github.com/zhongfly/mpv-winbuild, unchanged.
+  Mac: libmpv-2.dylib, our own LGPL build of mpv 0.42.0; the script it is made with and the list of its sources are in
+  https://github.com/volodya88i/jGlancer (scripts/mpv-macos.ps1, scripts/mpv-sources.ps1).
+
+FFmpeg — inside libmpv: LGPL-3.0-or-later on Windows, LGPL-2.1-or-later on the Mac
+  Copyright (C) FFmpeg developers. https://ffmpeg.org  Licence texts: LGPL-3.0.txt with GPL-3.0.txt, which it refers
+  to, and LGPL-2.1.txt. FFmpeg is based in part on the work of the Independent JPEG Group.
+
+The other libraries inside libmpv — LGPL, MPL-2.0, Apache-2.0, BSD, MIT and similar licences
+  Each is named with its licence and copyright in libmpv-ThirdParty.txt, among them libplacebo, FriBidi, libbluray,
+  libudfread, libssh, LAME, SoX Resampler, OpenAL Soft, uchardet and GNU libiconv (GNU LGPL: LGPL-2.1.txt), subrandr
+  (MPL-2.0: MPL-2.0.txt), dav1d, libass, HarfBuzz and FreeType.
+  Portions of this software are copyright (C) The FreeType Project (www.freetype.org). All rights reserved.
+
+Sources of the libraries under the GNU LGPL and the MPL
+  Every release of jGlancer carries them beside the program: jGlancer-<version>-library-sources.zip on
+  https://github.com/volodya88i/jGlancer/releases. For at least three years after a version came out, anyone can also
+  ask for them, free of charge, at https://github.com/volodya88i/jGlancer/issues.
+
+jStretch 1.3.0 — jStretch Freeware License (free of charge, closed source)
+  jStretch (C) 2026 Nichita Berlean (ryonoi). Speed and pitch of songs (jstretch.dll, libjstretch.dylib).
+  Licence text: jStretch-LICENSE.txt. Parts of others inside it: jStretch-ThirdParty.txt.
+
+Avalonia — MIT
+  Copyright (c) AvaloniaUI OÜ and contributors. https://avaloniaui.net
+  Parts of others inside it: Avalonia-ThirdPartyNotices.txt.
+
+MicroCom — MIT
+  Copyright (c) 2021 Nikita Tsukanov. https://github.com/kekekeks/MicroCom
+
+SkiaSharp and HarfBuzzSharp — MIT
+  Copyright (c) 2015-2016 Xamarin, Inc. Copyright (c) 2017-2018 Microsoft Corporation.
+  https://github.com/mono/SkiaSharp
+
+Skia — BSD-3-Clause
+  Copyright (c) 2011 Google Inc. All rights reserved. https://skia.org
+  Its licence text and the parts of others inside it and HarfBuzzSharp (libjpeg-turbo, libpng, libwebp, zlib, expat,
+  FreeType, the DNG SDK, piex and others): Skia-ThirdPartyNotices.txt.
+
+HarfBuzz — MIT ("Old MIT")
+  Copyright (c) HarfBuzz authors. https://harfbuzz.github.io
+
+ANGLE — BSD-3-Clause
+  Copyright 2018 The ANGLE Project Authors. Licence text: BSD-ANGLE.txt.
+
+.NET runtime and libraries, Microsoft.Data.Sqlite — MIT
+  Copyright (c) .NET Foundation and Contributors. https://dot.net
+  Parts of others inside the runtime: DotNet-ThirdPartyNotices.txt.
+
+.NET Community Toolkit (CommunityToolkit.Mvvm) — MIT
+  Copyright (c) .NET Foundation and Contributors.
+
+SQLitePCLRaw — Apache-2.0
+  Copyright (c) Zumero, LLC (Eric Sink). https://github.com/ericsink/SQLitePCL.raw
+  Licence text: Apache-2.0.txt.
+
+SQLite — public domain. https://sqlite.org
+
+Inter — SIL Open Font License 1.1
+  Copyright (c) 2016 The Inter Project Authors. https://rsms.me/inter  Licence text: OFL-Inter.txt.
+
+Unbounded — SIL Open Font License 1.1. Licence text: OFL-Unbounded.txt.
+
+JetBrains Mono — SIL Open Font License 1.1
+  Copyright 2020 The JetBrains Mono Project Authors. Licence text: OFL-JetBrainsMono.txt.
+
+ONNX Runtime — MIT
+  Copyright (c) Microsoft Corporation. https://onnxruntime.ai  Runs the stem splitter's model on Windows
+  (onnxruntime.dll).
+  Its own third-party notices: ONNXRuntime-ThirdPartyNotices.txt.
+
+DirectML — Microsoft Software License Terms (redistributable)
+  Copyright (c) Microsoft Corporation. https://github.com/microsoft/DirectML  Runs the model on the GPU
+  (DirectML.dll, Windows only). Licence text: DirectML-LICENSE.txt.
+
+Demucs (htdemucs, htdemucs_6s) — MIT
+  Copyright (c) Meta Platforms, Inc. and affiliates. https://github.com/facebookresearch/demucs
+  The stem splitter's models, converted to ONNX (Windows) and Core ML (Mac); not part of the installer, downloaded when
+  a split first needs them.
+
+Mel-Band RoFormer vocals model — MIT
+  Copyright (c) Kimberley Jensen. https://huggingface.co/KimberleyJSN/melbandroformer
+  The architecture is Mel-Band RoFormer (Wang et al., 2023). Converted to ONNX (Windows) and Core ML (Mac); not
+  part of the installer, downloaded when a split into 2 stems at High Quality first needs it.
+
+
+The MIT licence
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+  documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+  the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+  the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+  THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.

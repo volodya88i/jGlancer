@@ -1,0 +1,67 @@
+jStretch Freeware License
+Copyright (C) 2026 Nichita Berlean (ryonoi). All rights reserved.
+(Русский текст ниже / Russian text below)
+
+"jStretch" means the compiled programs jstretch and jpitch, the compiled library in all its forms (jstretch.dll with jstretch.lib,
+libjstretch.so, libjstretch.dylib, libjstretch.a, JStretchCore) and the documentation in this package.
+
+1. Use. Anyone may use jStretch free of charge, for private and for commercial work. What you make with it (sounds, music,
+   videos) is yours: nothing is owed and no credit is required.
+2. Copies. You may copy jStretch and pass it on, complete, unchanged, free of charge and with this text.
+3. In other programs. You may put jStretch into any program, free or paid, private or commercial, and publish or sell that
+   program with jStretch inside. Nothing is owed for it and no permission has to be asked. Two things are required:
+   a) this text comes with your program, and
+   b) your program names jStretch where it names other people's work, for example
+      "jStretch (C) 2026 Nichita Berlean (ryonoi)".
+   Your program may have any licence of its own, an open-source one too. That licence does not extend to jStretch.
+4. Technical changes that are allowed for this: linking the library, signing with your own certificate, leaving out the files
+   or the code for some systems and processors, renaming the file, packing it into an app or an installer.
+5. For anything not named here, ask for written permission first.
+6. Not allowed: selling jStretch by itself or charging for a copy of it (the price of a program that contains it, point 3, is
+   not such a charge); changing it in other ways than in point 4; decompiling, disassembling or other reverse engineering,
+   except where the law allows it whatever a licence says; removing the copyright notice; presenting jStretch as your own work.
+7. The source code is not published and is not covered by this licence. All rights not granted here are reserved.
+8. Free of these conditions are the files that connect jStretch with other programs: everything in the folders
+   include, csharp, python, cmake and examples, module.modulemap, Package.swift, JStretch.swift, JPitch.swift, jglancer.patch and the examples in the
+   documentation. They may be used, copied, changed and published without any condition, also under another licence. The parts of
+   other people inside the compiled files are named in THIRD-PARTY.txt; their own terms apply to them.
+9. Whoever breaks these terms loses the rights given here. Later versions of jStretch may come under other terms.
+10. NO WARRANTY. jStretch IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. AS FAR AS THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM OR
+   DAMAGE ARISING FROM jStretch OR ITS USE. Keep copies of your files.
+
+============================================================================================================================
+
+Лицензия jStretch (бесплатная программа с закрытым кодом)
+Copyright (C) 2026 Nichita Berlean (ryonoi). Все права защищены.
+
+«jStretch» — это собранные программы jstretch и jpitch, собранная библиотека во всех её видах (jstretch.dll с jstretch.lib, libjstretch.so,
+libjstretch.dylib, libjstretch.a, JStretchCore) и документация из этого пакета.
+
+1. Использование. Пользоваться jStretch можно бесплатно, для себя и в коммерческой работе. То, что с ним сделано (звуки, музыка,
+   видео), принадлежит вам: платить и указывать автора не нужно.
+2. Копии. jStretch можно копировать и передавать другим: целиком, без изменений, бесплатно и с этим текстом.
+3. В других программах. jStretch можно встроить в любую программу, бесплатную или платную, личную или коммерческую, и публиковать
+   или продавать её вместе с jStretch. Платить за это и спрашивать разрешение не нужно. Обязательны две вещи:
+   а) к программе приложен этот текст и
+   б) jStretch назван там, где перечислены чужие работы, например
+      «jStretch (C) 2026 Nichita Berlean (ryonoi)».
+   У самой программы может быть любая лицензия, в том числе открытая. На jStretch она не распространяется.
+4. Технические изменения, которые для этого разрешены: подключить библиотеку, подписать своим сертификатом, убрать файлы или
+   код для части систем и процессоров, переименовать файл, упаковать в приложение или установщик.
+5. Для всего, что здесь не названо, сначала нужно письменное разрешение.
+6. Нельзя: продавать сам jStretch или брать деньги за его копию (цена программы, в которую он встроен по пункту 3, сюда не
+   относится); менять его иначе, чем в пункте 4; декомпилировать, дизассемблировать и другими способами восстанавливать исходный
+   код, кроме случаев, когда закон разрешает это независимо от лицензии; убирать указание автора; выдавать jStretch за свою
+   работу.
+7. Исходный код не публикуется, эта лицензия на него не распространяется. Все права, которые здесь не переданы, сохранены.
+8. Эти условия не касаются файлов, которые соединяют jStretch с другими программами: всё из папок include, csharp,
+   python, cmake и examples, module.modulemap, Package.swift, JStretch.swift, JPitch.swift, jglancer.patch и примеры из документации. Их можно
+   использовать, копировать, менять и публиковать без условий, в том числе под другой лицензией. Чужие части внутри собранных
+   файлов названы в THIRD-PARTY.txt, для них действуют их собственные условия.
+9. Тот, кто нарушает условия, теряет полученные здесь права. У следующих версий jStretch условия могут быть другими.
+10. БЕЗ ГАРАНТИЙ. jStretch предоставляется «как есть», без каких-либо гарантий, явных или подразумеваемых, включая пригодность для
+   конкретной цели и отсутствие нарушений чужих прав. Насколько позволяет закон, автор не отвечает за убытки, связанные с jStretch
+   или его использованием. Храните копии своих файлов.
+
+If the two texts differ, the English one applies. При расхождениях действует английский текст.
