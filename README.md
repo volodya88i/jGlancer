@@ -29,6 +29,31 @@ its own program. jGlancer opens your folders as they are, with nothing to import
 - **Opens nearly everything.** RAW, HEIC, AVIF, JPEG XL, OpenEXR and Photoshop pictures, MKV, AVI and HDR video, FLAC, Ogg and AIFF songs.
 - **Careful with files.** Copies between drives are checked, large ones can be stopped, and what you move, rename or put in the Recycle Bin can be undone.
 
+## What you would not expect from a media browser
+
+**Takes songs apart.** Neural networks (Demucs and Mel-Band RoFormer) split any song into vocals and instrumental, or into drums, bass,
+guitar and piano as well. Make a backing track, study a part, sample a beat. It all runs on your own computer: the model is
+downloaded once, your music is never uploaded, and there is nothing to pay.
+
+**Finds the words by itself.** Play a song and its text appears beside the cover, moving line by line with the singing where the text is timed.
+It comes from your own files or, once you allow that, from lrclib.net. Click a line to jump to it. Texts already found work offline.
+
+**Knows tempo and key.** For one song or a whole folder, then search by them: `bpm:120-128 key:8a` finds what mixes together. Change
+the tempo without the pitch, or the pitch without the tempo.
+
+**Searches by how things look.** `color:#3366ff` finds blue photos and videos, Find Similar finds shots like the one you picked.
+No tags to write, and no cloud that sees your photos.
+
+**Understands log footage.** One button turns the flat, grey picture of a Sony, Canon, DJI or other camera into normal colors, before you
+open an editor.
+
+**Cuts out the best part.** Mark a piece of a video or song and save it. Videos are cut to the exact frame, or, if you prefer, copied
+without encoding them again, with no loss at all.
+
+**Looks inside with one key.** Space in Windows Explorer shows a photo, video, song, PDF or Photoshop file at once.
+
+There are good programs for each of these. We made jGlancer because we wanted them in the window where the files already are.
+
 ## Photos
 
 <img src="https://github.com/volodya88i/jGlancer/releases/download/v0.8.0/photo.png" width="900" alt="A photo fills the window, with a histogram in the corner and a filmstrip below">
@@ -45,7 +70,7 @@ its own program. jGlancer opens your folders as they are, with nothing to import
 <img src="https://github.com/volodya88i/jGlancer/releases/download/v0.8.0/video.png" width="900" alt="A video with its controls and the filmstrip lying on the picture">
 
 - Step frame by frame, with timecode, frame numbers and chapters. Long videos go on where you left off.
-- Cut out a part and save it without encoding it again.
+- A preview over the timeline, a waveform of the sound, and any frame saved as a picture.
 - See log footage in normal colors: conversions for Sony, Panasonic, Canon, DJI, Apple, Fujifilm and Nikon, or your own `.cube` files.
 - Audio tracks, subtitles, speed, and HDR on displays that show it.
 
@@ -55,7 +80,7 @@ its own program. jGlancer opens your folders as they are, with nothing to import
 
 - Song texts beside the cover, following the song line by line.
 - A waveform to zoom into, tempo and key, and a new speed or pitch that still sounds clean.
-- Split a song into 2, 4 or 6 stems, such as vocals and drums, on your own computer.
+- Split into 2, 4 or 6 stems, saved as files of their own.
 - Loudness, ReplayGain, a mini player, media keys, and backdrops that move with the sound.
 
 <img src="https://github.com/volodya88i/jGlancer/releases/download/v0.8.0/song-oscilloscope.png" width="900" alt="A song playing in front of an oscilloscope in the colors of its cover">
@@ -115,8 +140,17 @@ Want to help with development, hear what is planned, or suggest something? Come 
 ## По-русски
 
 jGlancer показывает фото, видео и музыку в одном быстром окне. Папки открываются как есть, импортировать ничего не нужно.
-Пробел быстро показывает выбранный файл, до девяти фото можно сравнить рядом, из видео вырезать кусок без перекодирования,
-а песню слушать с текстом, в другом темпе или разделить на дорожки прямо на своём компьютере.
+Пробел быстро показывает выбранный файл, до девяти фото можно сравнить рядом.
+
+**Чего не ждёшь от просмотрщика файлов:**
+
+- **Разбирает песни на дорожки.** Нейросети отделяют вокал от музыки или достают барабаны, бас, гитару и пианино. Всё считается на вашем
+  компьютере, бесплатно и без ограничений.
+- **Сам находит текст песни** и, если он с разметкой по времени, ведёт его строка за строкой вместе с голосом. В интернете ищет, только если вы разрешите.
+- **Определяет темп и тональность**, хоть у целой папки, и ищет по ним: `bpm:120-128 key:8a`.
+- **Ищет фото и видео по цвету** и находит похожие снимки, ничего не отправляя в облако.
+- **Показывает log-видео в нормальных цветах** одной кнопкой.
+- **Вырезает кусок видео или песни:** точно по кадру или, если включить в настройках, без перекодирования и потерь.
 
 Программа бесплатная, без рекламы, регистрации и слежки. Интерфейс на русском и английском.
 
