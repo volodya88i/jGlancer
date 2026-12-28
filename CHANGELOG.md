@@ -4,6 +4,17 @@ All notable changes to jGlancer for Windows and macOS. Versions are `major.minor
 features or something removed, the patch number with fixes; the version changes with each published release. Versions up to
 0.7.0 were for Windows only: the Mac app had versions of its own until then.
 
+## 0.8.1 — 2026-12-28
+
+**Fixed**
+
+- Deleting a file on some external drives said "Failed" although the file had gone to the Recycle Bin. Undo works there now, too.
+- On Windows, the Recycle Bin in the sidebar is called that in English, too, no longer Trash.
+
+**If something goes wrong**
+
+- Help → Report a Problem… also shows what went wrong with copying, moving or deleting lately, without file or folder names.
+
 ## 0.8.0 — 2026-12-27
 
 The first version for both Windows and macOS: one app, built from the same code. It takes over the library and settings of
